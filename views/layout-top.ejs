@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <nav class="bg-blue-900 text-white p-4 shadow-lg flex justify-between">
+        <a href="/" class="font-bold text-xl">ASU Eng Portal</a>
+        <div>
+            <% if (locals.user) { %>
+                <a href="/dashboard" class="mx-2">Dashboard</a>
+                <a href="/courses" class="mx-2">Courses</a>
+                <a href="/logout" class="bg-red-500 px-3 py-1 rounded">Logout</a>
+            <% } else { %>
+                <a href="/login" class="mx-2">Login</a>
+                <a href="/register" class="bg-blue-600 px-3 py-1 rounded">Register</a>
+            <% } %>
+        </div>
+    </nav>
+    <main class="container mx-auto mt-10 p-4">
